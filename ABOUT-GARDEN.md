@@ -8,8 +8,8 @@
 | Metric | Garden count | Before deduplication |
 | --- | ---: | ---: |
 | Releases | 26 | — |
-| Commits | 1,411 | — |
-| Merges | 136 | — |
+| Commits | 1,415 | — |
+| Merges | 137 | — |
 | Source files | 641 | 758 |
 | Lines of code | 98,805 | 109,096 |
 | Docs | 360 | 409 |
