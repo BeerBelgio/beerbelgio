@@ -11,7 +11,7 @@
 | Commits | 1,415 | — |
 | Merges | 137 | — |
 | Source files | 641 | 758 |
-| Lines of code | 98,805 | 109,096 |
+| Lines of code | 98,868 | 109,159 |
 | Docs | 360 | 409 |
 | Projects | 10 | — |
 | Activities | 8 | — |
