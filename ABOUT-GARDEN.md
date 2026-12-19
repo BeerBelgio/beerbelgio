@@ -16,7 +16,7 @@
 | Docs | 360 | 409 |
 <!-- garden:end -->
 
-**Projects and activities** come from the DES catalog. Activities include work that is open or paused.
+**Projects and activities** come from the DES (DigitalEcoSystem) catalog. Activities include work that is open or paused.
 
 ## How it updates
 
