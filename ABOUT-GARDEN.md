@@ -4,22 +4,17 @@
 
 ## Inside the Garden
 
-<!-- garden:begin -->
-| Metric | Garden count | Before deduplication |
-| --- | ---: | ---: |
-| Releases | 26 | — |
-| Commits | 1,415 | — |
-| Merges | 137 | — |
-| Source files | 641 | 758 |
-| Lines of code | 98,868 | 109,159 |
-| Docs | 360 | 409 |
-| Projects | 10 | — |
-| Activities | 8 | — |
-<!-- garden:end -->
-
 **Releases, commits and merges** track verified events in the eligible repositories. Commits count attributed human work on the main branch. Merges count accepted pull requests in the Digital EcoSystem under its attribution rules.
 
 **Source files, lines of code and docs** describe the current contents of nine repositories. Two files with identical bytes count once, even across projects. CLOC counts code lines after duplicate files are removed. A line repeated within a file still counts. The last column includes duplicate files. Removing or consolidating work can lower these numbers.
+
+<!-- garden:begin -->
+| Metric | Garden count | Before deduplication |
+| --- | ---: | ---: |
+| Source files | 641 | 758 |
+| Lines of code | 98,868 | 109,159 |
+| Docs | 360 | 409 |
+<!-- garden:end -->
 
 **Projects and activities** come from the DES catalog. Activities include work that is open or paused.
 
