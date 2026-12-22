@@ -12,8 +12,8 @@
 | Metric | Garden count | Before deduplication |
 | --- | ---: | ---: |
 | Source files | 641 | 758 |
-| Lines of code | 98,868 | 109,159 |
-| Docs | 360 | 409 |
+| Lines of code | 98,921 | 109,212 |
+| Docs | 363 | 412 |
 <!-- garden:end -->
 
 **Projects and activities** come from the DES (DigitalEcoSystem) catalog. Activities include work that is open or paused.
