@@ -11,8 +11,8 @@
 <!-- garden:begin -->
 | Metric | Garden count | Before deduplication |
 | --- | ---: | ---: |
-| Source files | 662 | 780 |
-| Lines of code | 102,210 | 112,461 |
+| Source files | 664 | 782 |
+| Lines of code | 102,404 | 112,655 |
 | Docs | 378 | 425 |
 <!-- garden:end -->
 
